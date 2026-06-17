@@ -181,14 +181,12 @@ export const cliOptions = {
       'Adds source-level fingerprint patches (canvas/WebGL/audio/GPU). ' +
       'Binary auto-downloads (~200MB) on first use. Identity is persisted ' +
       'per profile in <profile>/.cloak-seed.',
-    default: false,
     conflicts: ['browserUrl', 'wsEndpoint', 'executablePath', 'channel'],
   },
   legacyStealth: {
     type: 'boolean',
     description:
       'Explicitly select the legacy stealth-args path (DEFAULT_ARGS + STEALTH_ARGS + HARMFUL_ARGS ignored). This is the fork default and matches behavior before --cloak existed; the flag exists as a documented fallback gate when --cloak misbehaves on a target site.',
-    default: false,
     conflicts: ['cloak'],
   },
   artifactsDir: {
